@@ -640,12 +640,13 @@
 
 # ► TikTok Tools
 
-* ⭐ **[EinzzTools](https://einzzcookie.org/)** - TikTok User Lookup & Archive / Monitor / Viewer / Link Tracker / Comment & Video Exporter & more / [Telegram](https://t.me/tiktracksite)
+* ⭐ **[EinzzTools](https://einzzcookie.org/)** - TikTok User Lookup/Archive/Monitor / Link Tracker / Comment & Video Downloader & more / [Telegram](https://t.me/einzztools)
 * [Urlebird](https://urlebird.com/) or [⁠PeekProfile](https://peekprofile.com/) - TikTok Frontend / Viewers
 * [myfaveTT](https://myfavett.com/), [TokSave](https://toksave.social/), [SSSTik](https://ssstik.io/), [⁠TikWM](https://tikwm.com/originalDownloader.html), or [tiktok-to-ytdlp](https://github.com/Dinoosauro/tiktok-to-ytdlp) - TikTok Video Downloaders
 * [TikTok Tools](https://omar-thing.site/) - TikTok User Finder / Search / Story Viewer / Downloader / Link Tracker & more / [Telegram](https://t.me/tiktokinfosite)
 * [⁠BXD Enhancer](https://method.billoxd.site/) - Bypass TikTok Compression
 * [⁠TikFinity](https://tikfinity.zerody.one/) - TikTok Live Toolkit / [Discord](https://discord.gg/uthtmVdpy8)
+* [⁠TikTok Live Recorder](https://github.com/Michele0303/tiktok-live-recorder) - Record TikTok Live Streams
 * [TikTok Chat Reader](https://tiktok-chat-reader.zerody.one/) - Live TikTok Chat Reader
 * [⁠TikTok Control Panel](https://github.com/ElectricArdvark/Tiktok-control-panel) - Control Panel / Extra Functionalities
 * [⁠TikTok Video Seeking](https://greasyfork.org/scripts/585042) - Enable Arrow Seeking for TikTok
